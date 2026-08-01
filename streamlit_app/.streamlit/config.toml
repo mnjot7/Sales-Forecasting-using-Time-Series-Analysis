@@ -1,0 +1,19 @@
+[server]
+headless = true
+port = 3000
+address = "0.0.0.0"
+enableCORS = false
+enableXsrfProtection = false
+runOnSave = true
+fileWatcherType = "auto"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#FF6E4A"
+backgroundColor = "#FBF5EC"
+secondaryBackgroundColor = "#FDE8DA"
+textColor = "#0F1B2D"
+font = "sans serif"
